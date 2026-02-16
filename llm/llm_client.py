@@ -5,7 +5,7 @@ from openai import OpenAI
 from .llm_reasoner import build_llm_prompt
 
 client = OpenAI(
-api_key="AIzaSyAic9vwbOawKMB9NUg-oo_zHk8lAsQ1sbU",
+api_key="",
 base_url="https://generativelanguage.googleapis.com/v1beta/openai/")
 
 
